@@ -407,6 +407,25 @@
     "sermons": [
       {
         "source": "cci-api",
+        "id": "6b299aa03cf0bedcb48600b0",
+        "slug": "the-humanity-of-christ",
+        "title": "The Humanity of Christ",
+        "speaker": "Apostle Emmanuel Iren",
+        "date": "2026-12-20",
+        "audioUrl": "https://sermons-cdn.essantra.joincci.org/sermon-assets/the-humanity-of-christ/the-humanity-of-christ-d26d0603-2cec-4c2f-87e1-d6f88b87b48d.mp3",
+        "youtubeUrl": "https://youtu.be/iLnkwXQura0?t=4835",
+        "pageUrl": "https://sermons.joincci.org/sermons/the-humanity-of-christ",
+        "thumbnail": "https://s3.eu-north-1.amazonaws.com/cci-axios-web-cms-assets//sermon-assets/the-humanity-of-christ/the-humanity-of-christ.jpg",
+        "duration": "2344",
+        "description": "He started by highlighting Isaiah 9:6, where the Bible affirms that Jesus is both truly God and human, and emphasized that Christ’s incarnation should shape believers’ humility, compassion, and practical concern for vulnerable and less privileged people. Through that prism, he highlighted a few key things by which a believer should operate. 📌 CHRIST’S DEITY AND HUMANITY ➔ Isaiah 9:6 describes a child is born and a son is given as “Wonderful Counsel, Mighty God, Everlasting Father, Prince of Peace.” This passage is a defense of Christ’s deity: Jesus’ humanity had an origin, but He is everlasting, without beginning or end. ➔ Denying Jesus’ humanity is as serious as denying his deity. Because human beings share flesh and blood, Christ likewise took on flesh and blood so that through death he could defeat the power of death. Salvation required one who was truly human and could die, and truly God. The incarnation is therefore presented as God’s wisdom for effective redemption. (Hebrews 2:14–18, 1 John 4:3) 📌 THE INCARNATION AS A MODEL FOR HUMANITY ➔ As believers, we should adopt Christ’s mindset: though he was God, he did not cling to status, but humbled himself and made himself of no reputation. While the unique features of the incarnation cannot be repeated, its principle of humility can be followed. (Philippians 2:5) ➔ Religious activity and spiritual gifts do not necessarily produce compassion. Christianity should change how people treat others, rather than leave them protective of their own position, possessions, or status. 📌 PRIVILEGE, SOCIAL DISTANCE, AND COMPASSION ➔ We must take note of the realities faced by people with less privilege and to resist becoming isolated as wealth increases. ➔ We must engage directly with vulnerable communities, including children who are out of school, and recognize that what feels like scarcity to one person may be an extraordinary opportunity to another. ➔ The humanity of Christ is a reminder that love must always find expression in how we treat people. Jesus, though fully God, chose to take on human form, drawing near to the very people He came to save. As we reflect on the teaching from yesterday, may we never become so comfortable in our privileges that we lose sight of the needs of others. May our faith make us more compassionate, our blessings make us more generous, and our understanding of Christ move us to treat every person with dignity and love.",
+        "series": "Down to Earth",
+        "tags": [],
+        "topics": [
+          "gifts"
+        ]
+      },
+      {
+        "source": "cci-api",
         "id": "6b19c8773cf0bedcb47d8be8",
         "slug": "tongues-rbc-26-tremble",
         "title": "Tongues - RBC 26 Tremble",
